@@ -12,6 +12,8 @@ I take a project from idea to a working product on my own: frontend, backend, AI
 
 ⭐ 5.0 rating on Upwork · [Hire me on Upwork](https://www.upwork.com/freelancers/~012fbae10f61972b0d)
 
+<a href="https://buymeacoffee.com/abdulrehman0513"><img src="https://img.shields.io/badge/-Buy%20me%20a%20coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"></a>
+
 ### 🚀 Featured project
 
 **[Trendaq](https://github.com/RehmanA33/trendaq)** — Open-source AI trading terminal for Exness. Trade XAUUSD, forex and crypto from the browser via the Exness Trader API, with ICT / Smart Money Concepts AI signals (Groq / OpenRouter). Self-hosted with Docker.
@@ -36,4 +38,4 @@ I take a project from idea to a working product on my own: frontend, backend, AI
 
 ### 📫 Reach me
 
-[Upwork](https://www.upwork.com/freelancers/~012fbae10f61972b0d)
+[Upwork](https://www.upwork.com/freelancers/~012fbae10f61972b0d) · [Buy Me a Coffee](https://buymeacoffee.com/abdulrehman0513)
